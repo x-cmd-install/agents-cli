@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/google/agents-cli/releases/457178975",
-  "assets_url": "https://api.github.com/repos/google/agents-cli/releases/457178975/assets",
-  "upload_url": "https://uploads.github.com/repos/google/agents-cli/releases/457178975/assets{?name,label}",
-  "html_url": "https://github.com/google/agents-cli/releases/tag/v1.16.0",
-  "id": 457178975,
+  "url": "https://api.github.com/repos/google/agents-cli/releases/466405819",
+  "assets_url": "https://api.github.com/repos/google/agents-cli/releases/466405819/assets",
+  "upload_url": "https://uploads.github.com/repos/google/agents-cli/releases/466405819/assets{?name,label}",
+  "html_url": "https://github.com/google/agents-cli/releases/tag/v1.17.0",
+  "id": 466405819,
   "author": {
     "login": "pwkowalski",
     "id": 214988617,
@@ -25,22 +25,22 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOR9TwcM4bP_9f",
-  "tag_name": "v1.16.0",
+  "node_id": "RE_kwDOR9TwcM4bzMm7",
+  "tag_name": "v1.17.0",
   "target_commitish": "main",
-  "name": "Release v1.16.0",
+  "name": "Release v1.17.0",
   "draft": false,
   "immutable": true,
   "prerelease": false,
-  "created_at": "2026-11-24T18:28:21Z",
-  "updated_at": "2026-11-24T18:35:11Z",
-  "published_at": "2026-11-24T18:35:11Z",
+  "created_at": "2026-12-02T14:04:29Z",
+  "updated_at": "2026-12-02T14:12:11Z",
+  "published_at": "2026-12-02T14:12:11Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/google/agents-cli/releases/assets/788377419",
-      "id": 788377419,
-      "node_id": "RA_kwDOR9TwcM4u_a9L",
-      "name": "google_agents_cli-1.16.0-py3-none-any.whl",
+      "url": "https://api.github.com/repos/google/agents-cli/releases/assets/822545986",
+      "id": 822545986,
+      "node_id": "RA_kwDOR9TwcM4xBw5C",
+      "name": "google_agents_cli-1.17.0-py3-none-any.whl",
       "label": "",
       "uploader": {
         "login": "pwkowalski",
@@ -65,18 +65,18 @@
       },
       "content_type": "application/octet-stream",
       "state": "uploaded",
-      "size": 1796634,
-      "digest": "sha256:ac0d4cc9ffd7e66ed7f7b38cd6c4484d06cb1c5bb901c7c5cc550a7dae7de036",
-      "download_count": 6,
-      "created_at": "2026-11-24T18:35:10Z",
-      "updated_at": "2026-11-24T18:35:10Z",
-      "browser_download_url": "https://github.com/google/agents-cli/releases/download/v1.16.0/google_agents_cli-1.16.0-py3-none-any.whl"
+      "size": 1820393,
+      "digest": "sha256:bef8d64a7a044a50c3d0324e514456377655a6cadecc3ee501f64022446d01e7",
+      "download_count": 1,
+      "created_at": "2026-12-02T14:12:09Z",
+      "updated_at": "2026-12-02T14:12:09Z",
+      "browser_download_url": "https://github.com/google/agents-cli/releases/download/v1.17.0/google_agents_cli-1.17.0-py3-none-any.whl"
     },
     {
-      "url": "https://api.github.com/repos/google/agents-cli/releases/assets/788377420",
-      "id": 788377420,
-      "node_id": "RA_kwDOR9TwcM4u_a9M",
-      "name": "google_agents_cli-1.16.0.tar.gz",
+      "url": "https://api.github.com/repos/google/agents-cli/releases/assets/822546003",
+      "id": 822546003,
+      "node_id": "RA_kwDOR9TwcM4xBw5T",
+      "name": "google_agents_cli-1.17.0.tar.gz",
       "label": "",
       "uploader": {
         "login": "pwkowalski",
@@ -101,15 +101,15 @@
       },
       "content_type": "application/x-gtar",
       "state": "uploaded",
-      "size": 1467549,
-      "digest": "sha256:d3a39951ff80058599dbc21013cf943d56599c74ce9957035ddfad0eddd5bdd6",
-      "download_count": 6,
-      "created_at": "2026-11-24T18:35:10Z",
-      "updated_at": "2026-11-24T18:35:10Z",
-      "browser_download_url": "https://github.com/google/agents-cli/releases/download/v1.16.0/google_agents_cli-1.16.0.tar.gz"
+      "size": 1478884,
+      "digest": "sha256:a5ad6ab0837384a768b4aa0de767c3e252020bbea173aef02d4688b2904531c9",
+      "download_count": 1,
+      "created_at": "2026-12-02T14:12:09Z",
+      "updated_at": "2026-12-02T14:12:10Z",
+      "browser_download_url": "https://github.com/google/agents-cli/releases/download/v1.17.0/google_agents_cli-1.17.0.tar.gz"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/google/agents-cli/tarball/v1.16.0",
-  "zipball_url": "https://api.github.com/repos/google/agents-cli/zipball/v1.16.0",
-  "body": "Release v1.16.0\n\n- **First-party extensions and templates under `google/agents-cli/extensions/` now resolve from `google/agents-cli-extensions`.**\n  - `agents-cli extension update <name>` is highly recommended to update an extension origin to the new one.\n  - `create`, `scaffold enhance` and `scaffold upgrade` update the template spec as well, unless a project is locked to an older agents-cli version.\n- Projects scaffolded from a template that includes an extension now record that extension properly.\n- Extensions from pre-approved sources now install without a trust prompt only at a concrete release tag such as `v1.2.3`.\n- Extension templates can opt into `--session-type` on `agent_runtime` by setting `settings.agent_runtime_session_types` in `.template/templateconfig.yaml`.\n- `agents-cli scaffold create --agent` now fetches templates from GitLab repos in nested groups and accepts GitLab `/-/tree/<ref>/<path>` links.\n  - https://github.com/google/agents-cli/issues/98\n- `agents-cli scaffold create` now uses the appropriate model and endpoint for checking Gemini platform credentials.\n  - https://github.com/google/agents-cli/issues/101\n- An unknown `--agent` value in `agents-cli create` now lists the built-in templates you can use.\n- Go projects scaffolded without a deployment target now document commands in a more accurate manner.\n- Playground banners, load tests and dataset guidance were improved in scaffolded projects.\n- `agents-cli deploy` to Cloud Run now handles env var values that contain commas.\n  - https://github.com/google/agents-cli/issues/100\n- `agents-cli deploy` to Cloud Run now names the organization policy that rejected a deploy, and for `constraints/run.allowedIngress` suggests the `--ingress` values left to try.\n- `agents-cli deploy --dry-run` for Cloud Run with Agent Identity now lists the IAM roles the deploy grants and the principal that receives them.\n- `agents-cli eval run` and `eval grade` without thresholds now end with `RESULT: NOT GATED` and a warning on how to set one, instead of `RESULT: PASS`. The exit code is unchanged (0).\n- `agents-cli eval optimize` accepts inline datasets in `--config`, and its `--config` and `--dataset` paths now work from subfolders. Config files with missing files, invalid JSON or wrongly typed fields fail with a clear error instead of a traceback.\n  - https://github.com/google/agents-cli/issues/99\n- `agents-cli eval run` now validates the eval metrics before running inference, so it fails immediately when a metric is misconfigured.\n- Locally executed `custom_function_file` evaluation metrics can now import helper files in the same directory."
+  "tarball_url": "https://api.github.com/repos/google/agents-cli/tarball/v1.17.0",
+  "zipball_url": "https://api.github.com/repos/google/agents-cli/zipball/v1.17.0",
+  "body": "Release v1.17.0\n\n- **Experimental support for ADK Java (`adk_java`), ADK Kotlin (`adk_kotlin`), and ADK TypeScript (`adk_ts`) templates has been introduced.**\n  - Experimental templates offer early support and may change between releases; work toward full support will continue.\n  - Currently supported: local development, testing, evaluation, A2A, and Cloud Run deployment (with in-memory sessions and CI/CD).\n  - Known limitations: no Agent Runtime or GKE deployment, persistent sessions, Cloud Trace export, BigQuery analytics, Memory Bank, Live mode (`--mode adk_live`), `eval optimize`, `eval dataset synthesize`, or (on Java and TypeScript) multi-turn eval cases. Work on implementing these features is in progress.\n  - https://github.com/google/agents-cli/issues/9\n- **Bundled skills are rewritten to be 54% shorter and framework-neutral.**\n  - Skills now route ADK projects to the ADK skill and extension frameworks (such as LangChain) to their own skill, with updated descriptions for better task routing.\n  - Coding agents interview you in short rounds before picking a stack, ask before applying Terraform, approving prod builds, or deleting resources, and include observability quality loops and eval cost/quality tuning.\n  - Run `agents-cli update` to get the new skills (names are unchanged).\n- **New ADK Python projects on Cloud Run and GKE now trace every request and drop the `fastapi<0.142.0` cap.**\n  - `app/fast_api_app.py` sets `OTEL_TRACES_SAMPLER=always_on` unless already set (set your own value to reduce trace volume), and templates now require `google-adk>=2.14.1` with FastAPI request spans included in traces.\n  - Existing projects are unchanged; add `os.environ.setdefault(\"OTEL_TRACES_SAMPLER\", \"always_on\")` before `get_fast_api_app(...)` or run `agents-cli scaffold upgrade`.\n  - Action needed: `agents-cli scaffold upgrade` fails with a `uv add` error on 1.14.0 to 1.16.0 Cloud Run and GKE projects. Remove `\"fastapi<0.142.0\"` from `pyproject.toml` and rerun the upgrade.\n- Generated Dockerfiles now run as a non-root user.\n- `adk_python` projects with `--agent-gateway` now route `aiohttp` traffic through the egress proxy (keeping metadata server and localhost direct).\n  - https://github.com/google/agents-cli/issues/102\n- Fix `agents-cli lint` failing under `ty 0.0.114+` on newly created ADK Python projects.\n- `agents-cli create --agent <repo>@<40-char-sha>` and `/tree/<sha>/...` URLs now check out exact commits after verifying they are reachable from a branch or tag.\n- `agents-cli scaffold create` (missing project name) and invalid deployment target errors now name the template and list valid built-in templates or targets cleanly.\n- `agents-cli extension add` and `extension update --to` now support version specs and ranges\n- `agents-cli eval submit` adds `--experiment` and `--display-name`, and tags runs with the agent from your last Agent Runtime deploy.\n  - https://github.com/google/agents-cli/issues/54\n- Fix `agents-cli eval run` and `eval grade` failing with 404 on built-in metrics such as `final_response_quality`.\n  - https://github.com/google/agents-cli/issues/103\n- `agents-cli eval generate` and `eval run` now fail multi-turn cases when the server drops earlier turns (affects ADK Java and TypeScript servers).\n- `agents-cli eval` commands now report a missing `agents-cli-manifest.yaml` (instead of `pyproject.toml`) outside a project, and `eval dataset synthesize` fails fast on non-Python projects.\n- `agents-cli run` now reports lost local server connections in one line (no traceback) and points to the server log on connection loss and HTTP errors."
 }
