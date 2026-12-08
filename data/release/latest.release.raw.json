@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 1478884,
       "digest": "sha256:a5ad6ab0837384a768b4aa0de767c3e252020bbea173aef02d4688b2904531c9",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-02T14:12:09Z",
       "updated_at": "2026-12-02T14:12:10Z",
       "browser_download_url": "https://github.com/google/agents-cli/releases/download/v1.17.0/google_agents_cli-1.17.0.tar.gz"
