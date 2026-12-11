@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 1487543,
       "digest": "sha256:d0d13f9c740b1281d92afb79acbe9b3259b796df68f9e0f75595a07b1b5c9d4a",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-09T17:01:04Z",
       "updated_at": "2026-12-09T17:01:04Z",
       "browser_download_url": "https://github.com/google/agents-cli/releases/download/v1.18.0/google_agents_cli-1.18.0.tar.gz"
