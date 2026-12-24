@@ -14,13 +14,13 @@ x install agents-cli
 
 ## 代码洞察
 
-合计: **82,084** 行代码（覆盖前 5 种语言、共 **350** 个文件）。
+合计: **82,131** 行代码（覆盖前 5 种语言、共 **350** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Python | 54,544 | 6,312 | 8,431 | 257 |
+| Python | 54,552 | 6,312 | 8,432 | 257 |
 | Json | 14,164 | 0 | 0 | 19 |
-| Hcl | 4,365 | 1,109 | 863 | 55 |
+| Hcl | 4,401 | 1,110 | 863 | 55 |
 | JavaScript | 1,500 | 170 | 146 | 6 |
 | Go | 1,457 | 357 | 235 | 13 |
 
@@ -32,35 +32,35 @@ x install agents-cli
 
 ## 发布
 
-- **最新版本**: `v2.0.0a2` (2026-12-18)
-- **最近提交**: 2026-12-18
+- **最新版本**: `v1.19.0` (2026-12-23)
+- **最近提交**: 2026-12-23
 - **Release 含资产**: 2 个
 
 ## 流行度
 
-- **Star**: 6,636 · **Fork**: 770 · **开放 issue**: 102 · **贡献者**: 19
+- **Star**: 6,639 · **Fork**: 770 · **开放 issue**: 103 · **贡献者**: 20
 
 ## 累计统计
 
-- **发布数**: 37 · **已合并 PR**: 0 · **开放 PR**: 0 · **已关闭 issue**: 92 · **开放 issue**: 10 · **提交数**: 56
+- **发布数**: 38 · **已合并 PR**: 0 · **开放 PR**: 0 · **已关闭 issue**: 93 · **开放 issue**: 10 · **提交数**: 57
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 6 | 0 | 0 | 2 | 5 | 4 |
-| last60d | 2026-10-24 | 10 | 0 | 0 | 8 | 5 | 9 |
-| 90d | 2026-09-24 | 14 | 0 | 0 | 13 | 6 | 14 |
-| last180d | 2026-06-26 | 28 | 0 | 0 | 55 | 6 | 27 |
-| 360d | 2025-12-28 | 37 | 0 | 0 | 92 | 10 | 51 |
-| last720d | 2025-01-02 | 37 | 0 | 0 | 92 | 10 | 56 |
+| 30d | 2026-11-24 | 7 | 0 | 0 | 3 | 5 | 5 |
+| last60d | 2026-10-25 | 11 | 0 | 0 | 9 | 5 | 10 |
+| 90d | 2026-09-25 | 15 | 0 | 0 | 14 | 6 | 15 |
+| last180d | 2026-06-27 | 28 | 0 | 0 | 56 | 6 | 28 |
+| 360d | 2025-12-29 | 38 | 0 | 0 | 93 | 10 | 52 |
+| last720d | 2025-01-03 | 38 | 0 | 0 | 93 | 10 | 57 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [google_agents_cli-1.18.1-py3-none-any.whl](https://github.com/google/agents-cli/releases/download/v1.18.1/google_agents_cli-1.18.1-py3-none-any.whl) | 1.7 MiB | `other` |
-| [google_agents_cli-1.18.1.tar.gz](https://github.com/google/agents-cli/releases/download/v1.18.1/google_agents_cli-1.18.1.tar.gz) | 1.4 MiB | `native/unknown` |
+| [google_agents_cli-1.19.0-py3-none-any.whl](https://github.com/google/agents-cli/releases/download/v1.19.0/google_agents_cli-1.19.0-py3-none-any.whl) | 1.7 MiB | `other` |
+| [google_agents_cli-1.19.0.tar.gz](https://github.com/google/agents-cli/releases/download/v1.19.0/google_agents_cli-1.19.0.tar.gz) | 1.4 MiB | `native/unknown` |
 
 ## 改进这些数据
 
@@ -71,4 +71,4 @@ agents-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261223.yml` · 2026-12-23T06:41:44Z._
+_数据快照: `data/card/261224.yml` · 2026-12-24T07:02:42Z._

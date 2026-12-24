@@ -14,13 +14,13 @@ x install agents-cli
 
 ## Code insight
 
-Total: **82,084** lines of code across **350** files in the top 5 languages.
+Total: **82,131** lines of code across **350** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 54,544 | 6,312 | 8,431 | 257 |
+| Python | 54,552 | 6,312 | 8,432 | 257 |
 | Json | 14,164 | 0 | 0 | 19 |
-| Hcl | 4,365 | 1,109 | 863 | 55 |
+| Hcl | 4,401 | 1,110 | 863 | 55 |
 | JavaScript | 1,500 | 170 | 146 | 6 |
 | Go | 1,457 | 357 | 235 | 13 |
 
@@ -32,35 +32,35 @@ Total: **82,084** lines of code across **350** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v2.0.0a2` (2026-12-18)
-- **Last commit**: 2026-12-18
+- **Latest**: `v1.19.0` (2026-12-23)
+- **Last commit**: 2026-12-23
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 6,636 · **Forks**: 770 · **Open issues**: 102 · **Contributors**: 19
+- **Stars**: 6,639 · **Forks**: 770 · **Open issues**: 103 · **Contributors**: 20
 
 ## Totals (cumulative)
 
-- **Releases**: 37 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 92 · **Open issues**: 10 · **Commits**: 56
+- **Releases**: 38 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 93 · **Open issues**: 10 · **Commits**: 57
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 6 | 0 | 0 | 2 | 5 | 4 |
-| last60d | 2026-10-24 | 10 | 0 | 0 | 8 | 5 | 9 |
-| 90d | 2026-09-24 | 14 | 0 | 0 | 13 | 6 | 14 |
-| last180d | 2026-06-26 | 28 | 0 | 0 | 55 | 6 | 27 |
-| 360d | 2025-12-28 | 37 | 0 | 0 | 92 | 10 | 51 |
-| last720d | 2025-01-02 | 37 | 0 | 0 | 92 | 10 | 56 |
+| 30d | 2026-11-24 | 7 | 0 | 0 | 3 | 5 | 5 |
+| last60d | 2026-10-25 | 11 | 0 | 0 | 9 | 5 | 10 |
+| 90d | 2026-09-25 | 15 | 0 | 0 | 14 | 6 | 15 |
+| last180d | 2026-06-27 | 28 | 0 | 0 | 56 | 6 | 28 |
+| 360d | 2025-12-29 | 38 | 0 | 0 | 93 | 10 | 52 |
+| last720d | 2025-01-03 | 38 | 0 | 0 | 93 | 10 | 57 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [google_agents_cli-1.18.1-py3-none-any.whl](https://github.com/google/agents-cli/releases/download/v1.18.1/google_agents_cli-1.18.1-py3-none-any.whl) | 1.7 MiB | `other` |
-| [google_agents_cli-1.18.1.tar.gz](https://github.com/google/agents-cli/releases/download/v1.18.1/google_agents_cli-1.18.1.tar.gz) | 1.4 MiB | `native/unknown` |
+| [google_agents_cli-1.19.0-py3-none-any.whl](https://github.com/google/agents-cli/releases/download/v1.19.0/google_agents_cli-1.19.0-py3-none-any.whl) | 1.7 MiB | `other` |
+| [google_agents_cli-1.19.0.tar.gz](https://github.com/google/agents-cli/releases/download/v1.19.0/google_agents_cli-1.19.0.tar.gz) | 1.4 MiB | `native/unknown` |
 
 ## Improve this data
 
@@ -71,4 +71,4 @@ Install metadata for agents-cli lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:41:41Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T07:02:40Z._
