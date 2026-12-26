@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1829256,
       "digest": "sha256:87a33b8b46e6f3fbde6dfdc0b816a75f93e6aba5e7aaf3f643fa0890a674eb0a",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-23T10:19:53Z",
       "updated_at": "2026-12-23T10:19:53Z",
       "browser_download_url": "https://github.com/google/agents-cli/releases/download/v1.19.0/google_agents_cli-1.19.0-py3-none-any.whl"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 1488682,
       "digest": "sha256:efea713e6e9287fe343851140e8cff88f734aa2841bfe5cdfdd98d688679dcba",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-23T10:19:53Z",
       "updated_at": "2026-12-23T10:19:53Z",
       "browser_download_url": "https://github.com/google/agents-cli/releases/download/v1.19.0/google_agents_cli-1.19.0.tar.gz"
