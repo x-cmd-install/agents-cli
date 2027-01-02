@@ -7,7 +7,7 @@ about:
   latestVersion: "v1.19.0"
   latestRelease: "v1.19.0"
   latestPrerelease: "v2.0.0a2"
-  collectedAt: 2027-01-01T07:44:31Z
+  collectedAt: 2027-01-02T07:24:55Z
 timeline:
   created: 2026-04-08
   lastCommit: 2026-12-23
@@ -15,9 +15,9 @@ timeline:
   lastRelease: 2026-12-23
   lastPrerelease: 2026-12-18
 popularity:
-  star: 6676
-  watcher: 45
-  fork: 781
+  star: 6680
+  watcher: 44
+  fork: 782
   release: 38
   contributor: 20
   pullRequest: 0
@@ -35,15 +35,15 @@ language:
 totalBytes: 2977811
 recent:
   last30d:
-    since: 2026-12-02
-    release: 6
+    since: 2026-12-03
+    release: 5
     mergedPR: 0
     openPR: 0
     closedIssue: 4
     openIssue: 5
     commit: 4
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 10
     mergedPR: 0
     openPR: 0
@@ -51,15 +51,15 @@ recent:
     openIssue: 6
     commit: 10
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 14
     mergedPR: 0
     openPR: 0
-    closedIssue: 13
+    closedIssue: 12
     openIssue: 6
     commit: 14
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 26
     mergedPR: 0
     openPR: 0
@@ -67,7 +67,7 @@ recent:
     openIssue: 7
     commit: 27
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 38
     mergedPR: 0
     openPR: 0
@@ -75,7 +75,7 @@ recent:
     openIssue: 11
     commit: 52
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 38
     mergedPR: 0
     openPR: 0
@@ -91,7 +91,7 @@ total:
   commit: 57
 ---
 path: /home/runner/.x-repo/github.com/google/agents-cli
-collectedAt: 2027-01-01T07:44:33Z
+collectedAt: 2027-01-02T07:24:57Z
 loc:
   Python:
     code: 54552
