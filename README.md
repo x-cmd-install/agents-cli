@@ -38,7 +38,7 @@ Total: **82,131** lines of code across **350** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 6,676 · **Forks**: 781 · **Open issues**: 105 · **Contributors**: 20
+- **Stars**: 6,680 · **Forks**: 782 · **Open issues**: 105 · **Contributors**: 20
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **82,131** lines of code across **350** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 6 | 0 | 0 | 4 | 5 | 4 |
-| last60d | 2026-11-02 | 10 | 0 | 0 | 10 | 6 | 10 |
-| 90d | 2026-10-03 | 14 | 0 | 0 | 13 | 6 | 14 |
-| last180d | 2026-07-05 | 26 | 0 | 0 | 52 | 7 | 27 |
-| 360d | 2026-01-06 | 38 | 0 | 0 | 94 | 11 | 52 |
-| last720d | 2025-01-11 | 38 | 0 | 0 | 94 | 11 | 57 |
+| 30d | 2026-12-03 | 5 | 0 | 0 | 4 | 5 | 4 |
+| last60d | 2026-11-03 | 10 | 0 | 0 | 10 | 6 | 10 |
+| 90d | 2026-10-04 | 14 | 0 | 0 | 12 | 6 | 14 |
+| last180d | 2026-07-06 | 26 | 0 | 0 | 52 | 7 | 27 |
+| 360d | 2026-01-07 | 38 | 0 | 0 | 94 | 11 | 52 |
+| last720d | 2025-01-12 | 38 | 0 | 0 | 94 | 11 | 57 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for agents-cli lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:44:38Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:25:02Z._
